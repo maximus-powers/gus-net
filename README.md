@@ -1,4 +1,4 @@
-# 🔍 The GUS Framework (GUS-Net)
+# The GUS Framework (GUS-Net)
 
 [![arXiv](https://img.shields.io/badge/arXiv-2410.08388-b31b1b.svg)](https://arxiv.org/abs/2410.08388v4)
 [![HuggingFace](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Collection-yellow)](https://huggingface.co/collections/maximuspowers/gus-net-social-bias-ner-685f3eb04a8c3fb9e706cb96)
@@ -7,7 +7,7 @@
 
 > **A nuanced framework for detecting social bias in text that addresses the limitations of binary classification methods through multi-label token classification, focusing on three key linguistic components: Generalizations, Unfairness, and Stereotypes (GUS).**
 
-## 🎯 Overview
+## Overview
 
 The detection of social bias in text particularly challenging due to the limitations of binary classification methods that oversimplify nuanced biases and fail to identify the root cause of bias. These methods often lead to high emotional impact when content is misclassified as either "biased" or "fair."
 
@@ -43,7 +43,7 @@ Extensive experiments demonstrate that encoder-only models are particularly effe
 
 Detect and classify bias-related entities: **Generalizations**, **Unfairness**, and **Stereotypes** at the token level.
 
-### 📓 Notebooks
+### Notebooks
 
 | Resource | Description |
 |----------|-------------|
@@ -69,7 +69,7 @@ Detect and classify bias-related entities: **Generalizations**, **Unfairness**, 
 | [Binary Classification Training](BinaryClassification/bert_bias_binary_training.ipynb) | Legacy approach - Train BERT for sequence-level classification |
 
 ### Blog Post
-- [🔗 Binary Classification Methodology](https://www.linkedin.com/pulse/using-bert-social-bias-classification-maximus-powers-lv1ee/?trackingId=1sUDX9lOSrexQKMF68we5A%3D%3D)
+- [Binary Classification Methodology](https://www.linkedin.com/pulse/using-bert-social-bias-classification-maximus-powers-lv1ee/?trackingId=1sUDX9lOSrexQKMF68we5A%3D%3D)
 
 ## Resources & Links
 
